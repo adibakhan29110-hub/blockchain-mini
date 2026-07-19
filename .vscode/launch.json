@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run: Blockchain Demo",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/app/demo.py",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run: Flask API",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/app/api.py",
+      "console": "integratedTerminal"
+    }
+  ]
+}
